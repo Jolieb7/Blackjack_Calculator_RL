@@ -31,8 +31,6 @@ This was a collaborative project completed for **[COSC 4437 / Fall 2026]**.
 
 ## Repository Structure
 ```text
-├── Raw_data  
-│   └── simulated_Blackjack_Hands.zip         #Data taken from Kaggle (https://www.kaggle.com/datasets/dennisho/blackjack-hands)
 ├── README.md  
 ├── Report.pdf                                #Final written report
 ├── Src.code
@@ -41,3 +39,5 @@ This was a collaborative project completed for **[COSC 4437 / Fall 2026]**.
 │   └── Blackjack_SVM&LightGBM_Final.ipynb    #SVM & LightGBM Models 
 │   └── model_inputs_2000000.npz              #Model input for the MLP
 │   └── preproc_meta.pkl                      #Model input for the MLP
+
+(https://www.kaggle.com/datasets/dennisho/blackjack-hands)  #Data taken from Kaggle 
